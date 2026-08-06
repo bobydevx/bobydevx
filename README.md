@@ -45,9 +45,9 @@ Hola 👋, Soy Boby, desarrollador web full stack de España que trabaja con Rea
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="">Nebulla Gaming</a></h3>
-      <img src="https://res.cloudinary.com/dcauxh61z/image/upload/v1779178406/portada_NG_vgm9fh.png" alt="" height="190">
-      <p>Nebulla Gaming es una aplicación web de reservas diseñada para centros de gaming, que permite a los usuarios
+      <h3 align="center"><a href="">Cyberia</a></h3>
+      <img src="https://res.cloudinary.com/dcauxh61z/image/upload/v1786038939/Cyberia_Dashboard_nc7cf8.png" alt="" height="190">
+      <p>Cyberia es una aplicación web de reservas diseñada para centros de gaming, que permite a los usuarios
         reservar cabinas. </p>
       <p>
           <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
